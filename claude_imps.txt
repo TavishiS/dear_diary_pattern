@@ -1,0 +1,1 @@
+Before starting giving prompts --> \init --> creates claude.md
